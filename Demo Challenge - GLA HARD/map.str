@@ -1,0 +1,61 @@
+SCRIPT:Axirion
+"Demolition General challenge map by Axirion\n
+artemkosarew@gmail.com"
+End
+
+SCRIPT:MSG01
+"In-coming message:\n
+Seismic Device has been destroyed"
+End
+
+SCRIPT:HARD1
+"Infantry assault inbound!"
+End
+
+SCRIPT:HARD2
+"Raiders heading for your economy!"
+End
+
+SCRIPT:HARD3
+"Armored column inbound!"
+End
+
+SCRIPT:HARD4
+"Bomb trucks and terrorists inbound!"
+End
+
+SCRIPT:HARD5
+"Heavy assault: tanks, rockets and SCUD launchers!"
+End
+
+SCRIPT:HARD6
+"Enemy infantry are leaving their forward camp!"
+End
+
+SCRIPT:HARD7
+"Rebel ambush!"
+End
+
+SCRIPT:HARD8
+"Sneak attack tunnel detected!"
+End
+
+SCRIPT:HARD9
+"Anthrax bomb incoming!"
+End
+
+SCRIPT:HARD10
+"Demolition yard captured: $10,000!"
+End
+
+SCRIPT:HARD11
+"Demolition yard captured: $15,000!"
+End
+
+SCRIPT:HARD12
+"Demolition yard captured: $20,000!"
+End
+
+SCRIPT:HARD13
+"HARD MODE. Raid the demolition yards for cash."
+End
